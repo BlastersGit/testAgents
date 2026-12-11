@@ -1,0 +1,2 @@
+Archivo de ejemplo de MiniFTP.
+Este archivo de texto puede descargarse desde el cliente educativo.

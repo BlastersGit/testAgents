@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+.venv/
+venv/
+env/
+
+# Secretos y configuración local
+.env
+.env.*
+!.env.example
+secrets.*
+credentials.*
+password
+passwords
+password.*
+passwords.*
+token
+tokens
+token.*
+tokens.*
+*.local
+*.personal
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Descargas locales (se conserva el marcador de la carpeta)
+/descargas/*
+!/descargas/.gitkeep
+
+# Herramientas y sistema operativo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
